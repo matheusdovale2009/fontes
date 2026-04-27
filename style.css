@@ -1,0 +1,38 @@
+/*importando fonte do google*/
+@import url('https://fonts.googleapis.com/css2?family=Bungee+Outline&family=Oi&display=swap');
+@import url('https://fonts.cdnfonts.com/css/minecraft-4');
+@import url('https://fonts.cdnfonts.com/css/gravitation-falls');
+@import url('https://fonts.cdnfonts.com/css/pokemon-solid');
+* {
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+
+}
+h1{
+    font-family: "Oi", serif;
+    font-weight: 400;
+    font-style: normal; /*alternar o estilo da fonte*/
+   font-size: 60px;
+   color:tomato
+}
+p {
+    font-family: "Bungee Outline", sans-serif;
+    font-weight: 400;
+    font-style: normal;/*largura fonte*/
+    /*deixa fino ou groso*/
+
+    color:purple
+}
+body {
+    background-color: aquamarine;
+}
+h2 {
+    font-family: 'Minecraft', sans-serif;
+}
+h3 {
+    font-family: 'Gravitation Falls', sans-serif;
+}
+h4 {
+    font-family: 'Pokemon Solid', sans-serif;
+}
